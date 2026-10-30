@@ -56,16 +56,3 @@ layout: page
         </div>
     {%- endfor -%}
 </div>
-
-## Students
-{:.pb-0}
-
-<div class="row pb-3">
-    <div class="col-md-12">
-        <ul>
-            {%- for p in students -%}
-            <li>{{ p.name }}</li>
-            {%- endfor -%}
-        </ul>
-    </div>
-</div>
