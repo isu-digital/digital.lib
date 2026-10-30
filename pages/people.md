@@ -5,7 +5,8 @@ permalink: /people/
 layout: page
 ---
 
-{%- assign staff = site.data.dsi-people | where_exp: 's', 's.title != "Student"' -%}
+{%- assign staff = site.data.dsi-people | where_exp: 's', 's.title != "Student" and s.title != "Digital Inquiry Fellow"' -%}
+{%- assign fellows = site.data.dsi-people | where_exp: 'f', 'f.title == "Digital Inquiry Fellow"' -%}
 {%- assign students = site.data.dsi-people | where_exp: 'p', 'p.title == "Student"' -%}
 
 ## Staff
@@ -32,15 +33,26 @@ layout: page
     {%- endfor -%}
 </div>
 
-## Students
-{:.pb-0}
+## Digital Inquiry Fellows
+{:.pt-3 .pb-0}
 
-<div class="row pb-3">
-    <div class="col-md-12">
-        <ul>
-            {%- for p in students -%}
-            <li>{{ p.name }}</li>
-            {%- endfor -%}
-        </ul>
-    </div>
+<div class="row">
+    {%- for f in fellows -%}
+        <div class="col-md-6">
+            <div class="row pt-3 pb-5 align-items-center">
+                <div class="col-md-5 text-center">
+                    <img class="img-fluid rounded-circle lazyload w-75" alt="image of {{ f.name }}" src="{{ f.image | relative_url }}">
+                </div>
+                <div class="col-md-7">
+                <p>
+                <strong>{{ f.name }}</strong>, {{ f.degree }}, {{ f.program}}
+                {% if f.project %}
+                <br>
+                <strong>Project title:</strong> {{ f.project }}
+                {% endif %}
+                </p>
+                </div>
+            </div>
+        </div>
+    {%- endfor -%}
 </div>
