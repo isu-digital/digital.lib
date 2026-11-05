@@ -26,7 +26,7 @@ Graduate students benefit in many ways from having their scholarship in the Digi
 
 + And, links to items in the Digital Repository are stable so students can feel confident sharing them on their CVs and websites knowing their works will be available long after they graduate.
 
-{% include figure.html img="/assets/img/news-img/etd-map.png" width="75%" alt="World map showing shaded scale of number of downloads by country for October 2025 to October 2026" %}
+{% include figure.html img="/assets/img/news-img/creative-component-infographic-2026.jpg" width="100%" alt="infographic showing impact of ISU student creative components in the Digital Repository" %}
 
 ## Data-driven Success Stories
 
