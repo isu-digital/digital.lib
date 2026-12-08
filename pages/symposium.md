@@ -2,7 +2,8 @@
 title: Digital Scholarship Symposium
 nav: Symposium
 permalink: /symposium/
-layout: page
+layout: symposium
+sections: [About, Schedule, Presenters, Call for Proposals, Getting Here]
 ---
 <div class="px-2 pb-2 pt-1 my-4 bg-light rounded-3">
     <div class="container-fluid text-start">
@@ -15,7 +16,7 @@ layout: page
         <strong>Location:</strong> The Catalyst (Parks Library 199)
         </p>
         <div class="mx-5 mb-3 text-center">
-            <a href="#panel-recordings" class="btn btn-outline-primary me-2 mt-3 mt-lg-0">Panel Recordings</a>
+            <a href="/symposium/recordings/#recordings-2026" class="btn btn-outline-primary me-2 mt-3 mt-lg-0">Panel Recordings</a>
             <a href="#about" class="btn btn-outline-primary me-2 mt-3 mt-lg-0">About</a>
             <a href="#schedule" class="btn btn-outline-primary me-2 mt-3 mt-lg-0">Schedule</a>
             <a href="#presenters" class="btn btn-outline-primary me-2 mt-3 mt-lg-0">Presenters</a>
@@ -31,16 +32,6 @@ layout: page
 </div>
 
 <img src="/assets/img/2026-symposium/DSI_Symposium_Banner.jpg" alt="March 25, 2026 Digital Scholarship Symposium banner" class="img-fluid rounded mb-3">
-
-## Panel Recordings
-
-### Morning Panel—Public Digital Arts and Humanities: Community Impact Through Digital Projects
-
-{% include video-embed.html youtubeid="XVkU9swzHmc?si=0l7O2HsfZYWMgTFz" width=75 alt="video of a panel of scholars discussing public digital arts and humanities" %}
-
-### Afternoon Panel—Digital Pedagogy: Expanding Digital Literacy and Creativity in the Classroom
-
-{% include video-embed.html youtubeid="mXREUpgj7uc?si=gXquGecvlj4aPtDc" width=75 alt="video of a panel of scholars discussing digital pedagogy" %}
 
 ## About
 

@@ -196,3 +196,24 @@ ul.post-list {
 .breadcrumb-item.active {
     color: #C8102E !important;
 }
+
+/* Symposium side navigation */
+.symposium-nav .nav-link {
+    color: #7c2529;
+    border-left: 3px solid transparent;
+    border-radius: 0;
+    padding-left: 0.75rem;
+}
+
+.symposium-nav .nav-link:hover,
+.symposium-nav .nav-link:focus {
+    color: #C8102E;
+    text-decoration: underline;
+}
+
+.symposium-nav .nav-link.active {
+    color: #111;
+    font-weight: 700;
+    background-color: #f8f9fa;
+    border-left-color: #C8102E;
+}
