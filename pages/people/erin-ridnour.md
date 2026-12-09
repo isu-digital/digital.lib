@@ -20,7 +20,7 @@ projects:
    image_alt: "landscape view of Iowa State College campus in the late 1800s"
  - title: Computers Reading Cookbooks
    link: https://emanderson811.github.io/computers-reading-cookbooks/
-   image: https://isuu00001library103stg.z21.web.core.windows.net/assets/media/toledoclub.jpg
+   image: /assets/img/crc-cover-img.png
    image_alt: "cover of a cookbook with a black and white etching of a historical building"
  - title: The Day Edition
    link: https://emanderson811.github.io/day-edition/
