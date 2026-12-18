@@ -2,6 +2,8 @@
 title: Symposium Recordings
 permalink: /symposium/recordings/
 layout: symposium
+sections: ["2026", "2025", "2024"]
+section_prefix: recordings-
 ---
 
 ## 2026 {#recordings-2026}
