@@ -15,19 +15,6 @@ sections: [About, Schedule, Presenters, Call for Proposals, Getting Here]
         <br>
         <strong>Location:</strong> The Catalyst (Parks Library 199)
         </p>
-        <div class="mx-5 mb-3 text-center">
-            <a href="/symposium/recordings/#recordings-2026" class="btn btn-outline-primary me-2 mt-3 mt-lg-0">Panel Recordings</a>
-            <a href="#about" class="btn btn-outline-primary me-2 mt-3 mt-lg-0">About</a>
-            <a href="#schedule" class="btn btn-outline-primary me-2 mt-3 mt-lg-0">Schedule</a>
-            <a href="#presenters" class="btn btn-outline-primary me-2 mt-3 mt-lg-0">Presenters</a>
-            <a href="#call-for-proposals" class="btn btn-outline-primary me-2 mt-3 mt-lg-0">Call for Proposals</a>
-            <a href="#getting-here" class="btn btn-outline-primary me-2 mt-3 mt-lg-0">Getting Here</a>
-        </div>
-        <p class="text-center mb-2">
-            <strong>Past Symposia:</strong>
-            <a href="/symposium/2025/">2025</a> |
-            <a href="/symposium/2024/">2024</a>
-        </p>
     </div>
 </div>
 
