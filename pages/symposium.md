@@ -3,9 +3,9 @@ title: Digital Scholarship Symposium
 nav: Symposium
 permalink: /symposium/
 layout: symposium
-sections: [About, Schedule, Presenters, Call for Proposals, Getting Here]
+sections: [Symposium Details, About, Schedule, Presenters, Call for Proposals, Getting Here]
 ---
-<div class="px-2 pb-2 pt-1 my-4 bg-light rounded-3">
+<div id="symposium-details" class="px-2 pb-2 pt-1 my-4 bg-light rounded-3">
     <div class="container-fluid text-start">
         <p class="h2 fw-bold merriweather py-0">Symposium Details</p>
         <p class="fs-5">
