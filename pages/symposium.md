@@ -11,7 +11,7 @@ sections: [Symposium Details, About, Schedule, Presenters, Call for Proposals, G
         <p class="fs-5">
         <strong>Date:</strong> March 25, 2026
         <br>
-        <strong>Time:</strong> 9:15 a.m. - 3:00 p.m.
+        <strong>Time:</strong> 9:15 a.m.–3:00 p.m.
         <br>
         <strong>Location:</strong> The Catalyst (Parks Library 199)
         </p>
@@ -34,7 +34,7 @@ Registration has now closed. We look forward to seeing you!
 
 ### Registration
 
-*9:15–10:00 a.m. \| The Catalyst (Parks Library room 199)*
+*9:15–10:00 a.m. \| The Catalyst (Parks Library 199)*
 
 Start the morning off with coffee and a light breakfast in The Catalyst.
 

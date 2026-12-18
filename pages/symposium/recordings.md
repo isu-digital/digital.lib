@@ -6,6 +6,8 @@ sections: ["2026", "2025", "2024"]
 section_prefix: recordings-
 ---
 
+Watch recordings of panels from past Digital Scholarship Symposia.
+
 ## 2026 {#recordings-2026}
 
 ### Morning Panel—Public Digital Arts and Humanities: Community Impact Through Digital Projects
