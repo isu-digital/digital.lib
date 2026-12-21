@@ -1,0 +1,29 @@
+{% comment %}
+
+    Side navigation for the Symposium pages (used by the symposium layout).
+    Links to each year's page and the recordings page, then to the sections of the current page.
+    Sections of the current page are listed under the active symposium link if the page has a "sections" list in its front matter.
+
+{%- endcomment -%}
+{%- assign symposium_links = "2027|/symposium/;2026|/symposium/2026/;2025|/symposium/2025/;2024|/symposium/2024/;Recordings|/symposium/recordings/" | split: ";" -%}
+<nav class="symposium-nav position-sticky" style="top: 1rem;" aria-label="Symposium pages">
+    <div class="card">
+        <div class="card-body">
+            <p class="h5 merriweather fw-bold">Symposium</p>
+            <ul class="nav flex-column mb-2">
+                {% for link in symposium_links %}{% assign parts = link | split: "|" %}
+                <li class="nav-item">
+                    <a class="nav-link py-1{% if page.url == parts[1] %} active{% endif %}" href="{{ parts[1] | relative_url }}"{% if page.url == parts[1] %} aria-current="page"{% endif %}>{{ parts[0] }}</a>
+                    {% if page.url == parts[1] and page.sections %}
+                    <ul class="nav flex-column ms-3 small">
+                        {% for section in page.sections %}
+                        <li class="nav-item"><a class="nav-link py-1" href="#{{ page.section_prefix }}{{ section | slugify }}">{{ section }}</a></li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                </li>
+                {% endfor %}
+            </ul>
+        </div>
+    </div>
+</nav>
