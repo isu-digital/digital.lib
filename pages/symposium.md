@@ -20,7 +20,8 @@ sections: [Symposium Details, About, Schedule, Presenters, Call for Proposals, G
 
 <img src="/assets/img/2026-symposium/DSI_Symposium_Banner.jpg" alt="March 25, 2026 Digital Scholarship Symposium banner" class="img-fluid rounded mb-3">
 
-## About
+<details id="about" markdown="1">
+<summary><h2 class="d-inline">About</h2></summary>
 
 The Iowa State University Library's Digital Scholarship and Initiatives department and the Center for Excellence in the Arts and Humanities (CEAH), in collaboration with partners at Grinnell College and the University of Iowa, are excited to welcome you to our third annual Digital Scholarship Symposium, to be held March 25, 2026, in The Catalyst—Parks Library's dedicated digital research and learning space.
 
@@ -30,7 +31,11 @@ This year's theme, "Expanding Possibilities: Digital Scholarship for Communities
 
 Registration has now closed. We look forward to seeing you!
 
-## Schedule
+
+</details>
+
+<details id="schedule" markdown="1">
+<summary><h2 class="d-inline">Schedule</h2></summary>
 
 ### Registration
 
@@ -252,7 +257,10 @@ Professor of History Dr. Brian Rumsey will explain how he is using Fortepan IA t
 
 </details>
 
-## Presenters
+</details>
+
+<details id="presenters" markdown="1">
+<summary><h2 class="d-inline">Presenters</h2></summary>
 
 <img id="bettina-fabos" src="/assets/img/2026-symposium/bettina.jpg" alt="headshot of Bettina Fabos" loading="lazy" width="200" class="img-fluid rounded">
 
@@ -370,7 +378,10 @@ Tara is a first year graduate student in the Women's and Gender Studies program,
 
 Bambi Yost is an Associate Professor of Landscape Architecture at Iowa State University. She holds two masters degrees from the University of Colorado Denver: Landscape Architecture and Urban and Regional Planning. She specializes in children's play environments, benefits of risk-taking, environmental psychology, pedagogy, regenerative design, outdoor learning environments, and community design. She has presented at conferences, published articles, spoken on NPR, and collaborated extensively. To date she has helped master plan, design, and/or build and maintain 76 schoolyards in Colorado, Iowa, and Pennsylvania. She is also an avid gardener, playaholic, and cat-lover who spends as much time outside as possible.
 
-## Call for Proposals
+</details>
+
+<details id="call-for-proposals" markdown="1">
+<summary><h2 class="d-inline">Call for Proposals</h2></summary>
 
 The Iowa State University Library's Digital Scholarship and Initiatives department and the Center for Excellence in the Arts and Humanities (CEAH), in collaboration with partners at Grinnell College and the University of Iowa, invite proposals for the third annual Digital Scholarship Symposium, to be held Wednesday, March 25, 2026, in The Catalyst—Parks Library's dedicated digital research and learning space.
 
@@ -433,7 +444,10 @@ Proposals are accepted January 5, 2026 through 11:59 p.m. on February 2, 2026. R
 
 Please submit proposals through the [online submission form](https://docs.google.com/forms/d/e/1FAIpQLSeGsxL8sKEb_9SEMIYdDEnHh0PmHIs9k0qEHQ1sa9ECLawgOA/viewform){:target="_blank" rel="noopener"}. For questions, contact Michael Cummings at [mrc2@iastate.edu](mailto:mrc2@iastate.edu?subject=Digital%20Scholarship%20Symposium).
 
-## Getting Here
+</details>
+
+<details id="getting-here" markdown="1">
+<summary><h2 class="d-inline">Getting Here</h2></summary>
 
 If you plan on driving or taking public transportation to campus, please refer to the [visitor information](https://www.lib.iastate.edu/visit-and-study/library-locations/parks-library#visit){:target="_blank" rel="noopener"} section of the Parks Library page on our website. 
 
@@ -442,3 +456,5 @@ If you plan on driving or taking public transportation to campus, please refer t
 ### Getting around the library
 
 Please refer to the [Library floor maps](https://www.lib.iastate.edu/visit-and-study/floor-and-tier-maps/floor-1-parks){:target="_blank" rel="noopener"} to find your way to The Catalyst when you arrive in the morning. Signs will also be posted throughout the building pointing you in the right direction.
+
+</details>
