@@ -14,3 +14,24 @@ layout: default
         </div>
     </div>
 </div>
+
+<script>
+    // Symposium sections and abstracts are collapsed (<details>).
+    // Before jumping to a spot on the page, open every collapsed section around it.
+    function openSectionsAround(id) {
+        var el = document.getElementById(id);
+        while (el) {
+            if (el.tagName === 'DETAILS') { el.open = true; }
+            el = el.parentElement;
+        }
+        return document.getElementById(id);
+    }
+    document.addEventListener('click', function (event) {
+        var link = event.target.closest('a[href^="#"]');
+        if (link) { openSectionsAround(decodeURIComponent(link.hash.slice(1))); }
+    });
+    if (location.hash) {
+        var target = openSectionsAround(decodeURIComponent(location.hash.slice(1)));
+        if (target) { target.scrollIntoView(); }
+    }
+</script>

@@ -262,7 +262,7 @@ Professor of History Dr. Brian Rumsey will explain how he is using Fortepan IA t
 <details id="presenters" markdown="1">
 <summary><h2 class="d-inline">Presenters</h2></summary>
 
-<img id="bettina-fabos" src="/assets/img/2026-symposium/bettina.jpg" alt="headshot of Bettina Fabos" loading="lazy" width="200" class="img-fluid rounded">
+<img id="bettina-fabos" src="/assets/img/2026-symposium/bettina.jpg" alt="headshot of Bettina Fabos" loading="lazy" width="200" height="267" class="img-fluid rounded">
 
 **Bettina Fabos**, Ph.D., co-Director of Fortepan US; Director of Fortepan IA; Professor Emeritus in Interactive Digital Studies, the University of Northern Iowa
 
@@ -270,19 +270,19 @@ Dr. Bettina Fabos is the Director of the [Fortepan US](https://fortepan.us/){:ta
 
 [Professional Website](https://sites.uni.edu/fabos/){:target="_blank" rel="noopener"}
 
-<img id="karolina-calleros" src="/assets/img/2026-symposium/karolina.jpg" alt="headshot of Karolina Calleros" loading="lazy" width="200" class="img-fluid rounded">
+<img id="karolina-calleros" src="/assets/img/2026-symposium/karolina.jpg" alt="headshot of Karolina Calleros" loading="lazy" width="200" height="200" class="img-fluid rounded">
 
 **Karolina Calleros**, Grinnell College, Vivero Digital Fellows Program
 
 Hello, my name is Karolina Calleros. I'm currently a 4th year student attending Grinnell College majoring in Spanish with a concentration in Digital Studies. I'm a Vivero Fellow and have been working with them for the past year and a half but specifically with the project of today I have been working on it for a year, yet the project itself has been going on for much longer. My interest are advocacy work, digital studies, and digital media marketing.
 
-<img id="paige-hibbs" src="/assets/img/2026-symposium/Paige_H.jpeg" alt="headshot of Paige Hibbs" loading="lazy" width="200" class="img-fluid rounded">
+<img id="paige-hibbs" src="/assets/img/2026-symposium/Paige_H.jpeg" alt="headshot of Paige Hibbs" loading="lazy" width="200" height="232" class="img-fluid rounded">
 
 **Paige Hibbs**, Graduate Student in Women and Gender Studies, University of Northern Iowa
 
 Paige Hibbs is a graduate student in Women's and Gender Studies with a concentration in history at the University of Northern Iowa. Her current research focuses on women's collective organizing in the nineteenth century, particularly within women's voluntary and social organizations. Her broader scholarly interests include feminist theory and LGBTQ history with an emphasis on the historical construction of sexuality and community.
 
-<img id="chikako-inoue" src="/assets/img/2026-symposium/CINOUE_headshot.jpg" alt="headshot of Chikako Inoue" loading="lazy" width="200" class="img-fluid rounded">
+<img id="chikako-inoue" src="/assets/img/2026-symposium/CINOUE_headshot.jpg" alt="headshot of Chikako Inoue" loading="lazy" width="200" height="266" class="img-fluid rounded">
 
 **Chikako Inoue**, Grinnell College
 
@@ -290,7 +290,7 @@ Chikako Inoue is an undergraduate student majoring in Gender, Women's, and Sexua
 
 [Professional Website](https://vivero.chikaswork.sites.grinnell.edu/){:target="_blank" rel="noopener"}
 
-<img id="kevin-kane" src="/assets/img/2026-symposium/kkane%20cod%20pic2.jpg" alt="headshot of Kevin Kane" loading="lazy" width="200" class="img-fluid rounded">
+<img id="kevin-kane" src="/assets/img/2026-symposium/kkane%20cod%20pic2.jpg" alt="headshot of Kevin Kane" loading="lazy" width="200" height="250" class="img-fluid rounded">
 
 **Kevin Kane**, ISU GIS Facility, retired
 
@@ -298,7 +298,7 @@ Kevin Kane is Director Emeritus of the GIS Research Facility at Iowa State Unive
 
 [Professional Website](https://faculty.sites.iastate.edu/kkane/){:target="_blank" rel="noopener"}
 
-<img id="kevin-mason" src="/assets/img/2026-symposium/Mason-Headshot-Fall2025.jpg" alt="headshot of Kevin Mason" loading="lazy" width="200" class="img-fluid rounded">
+<img id="kevin-mason" src="/assets/img/2026-symposium/Mason-Headshot-Fall2025.jpg" alt="headshot of Kevin Mason" loading="lazy" width="200" height="300" class="img-fluid rounded">
 
 **Kevin Mason**, Ph.D., Department of History, University of Northern Iowa
 
@@ -306,37 +306,37 @@ Kevin Mason is a rural and environmental historian of the American Midwest, spec
 
 [Notes on Iowa site](https://www.notesoniowa.com/){:target="_blank" rel="noopener"}
 
-<img id="valery-mayorga-garcia" src="/assets/img/2026-symposium/ValeryFotoprof.jpg" alt="headshot of Valery Mayorga Garcia" loading="lazy" width="200" class="img-fluid rounded">
+<img id="valery-mayorga-garcia" src="/assets/img/2026-symposium/ValeryFotoprof.jpg" alt="headshot of Valery Mayorga Garcia" loading="lazy" width="200" height="286" class="img-fluid rounded">
 
 **Valery Mayorga Garcia**, Grinnell College
 
 Valery Mayorga Garcia is a 4th-year Political Science major at Grinnell College. Beyond her studies, Valery is a Digital Humanities Fellow for the Vivero Digital Fellows Program at Grinnell College, where she combines her intellectual curiosity for digital tools with her passion for accessibility in higher education to develop the digital project of Inclusive Communications for Student Organizations. Other extracurricular involvement includes: social media coordinator for Grinnell College's fashion magazine, international student representative for the student organization of Latinos, and social coordinator for the birding club.
 
-<img id="jane-mertens" src="/assets/img/2026-symposium/headshotmertens.jpeg" alt="headshot of Jane Mertens" loading="lazy" width="200" class="img-fluid rounded">
+<img id="jane-mertens" src="/assets/img/2026-symposium/headshotmertens.jpeg" alt="headshot of Jane Mertens" loading="lazy" width="200" height="200" class="img-fluid rounded">
 
 **Jane Mertens**, Grinnell College
 
 Jane Mertens is an assistant cataloger at Grinnell College Libraries. She has an Master in Information Science with a focus in Information organization. She has provided metadata support for the Haitian Arts Digital Crossroads project since 2024, and has worked for Grinnell College since 2020.
 
-<img id="caitlin-patton" src="/assets/img/2026-symposium/Caitlin_Patton_Headshot.jpg" alt="headshot of Caitlin Patton" loading="lazy" width="200" class="img-fluid rounded">
+<img id="caitlin-patton" src="/assets/img/2026-symposium/Caitlin_Patton_Headshot.jpg" alt="headshot of Caitlin Patton" loading="lazy" width="200" height="300" class="img-fluid rounded">
 
 **Caitlin Patton**, Iowa State University Museums
 
 Caitlin Patton is the Museum Security and Education Program Assistant for University Museums at Iowa State University, serving the Christian Petersen Art Museum, Art on Campus Collection, and Anderson Sculpture Garden. She leads curriculum-based engagements across multiple academic departments and contributes to the development of online educational resources and digital publications that support the museums' collections. She holds a B.A. in Art and Ancient Civilizations with a Museum Studies Certificate from the University of Iowa. Before joining Iowa State University in 2022, she served as Assistant Education Curator of Academic and Community Programs at the Bates Museum of Art.
 
-<img id="kiera-rennick" src="/assets/img/2026-symposium/rennickk@grinnell.edu-0.jpg" alt="headshot of Kiera Rennick" loading="lazy" width="200" class="img-fluid rounded">
+<img id="kiera-rennick" src="/assets/img/2026-symposium/rennickk@grinnell.edu-0.jpg" alt="headshot of Kiera Rennick" loading="lazy" width="200" height="300" class="img-fluid rounded">
 
 **Kiera Rennick**, Grinnell College, Vivero Digital Fellows Program
 
 Kiera Rennick is an undergraduate second-semester senior (Class of '26) attending Grinnell College. She is graduating with a BA in Theater, Dance, and Performance Studies, with an Environmental Studies concentration. This is her second year working in the Digital Vivero Fellows Program, after she developed an interest in digital humanities during her sophomore year. She is excited to use technology and digital humanities concepts in her theatrical work, and loves to explore the ways in which art can be showcased, shared, and archived digitally.
 
-<img id="gabriela-roznawska" src="/assets/img/2026-symposium/GabrielaRoznawska_Headshot.jpg" alt="headshot of Gabriela Roznawska" loading="lazy" width="200" class="img-fluid rounded">
+<img id="gabriela-roznawska" src="/assets/img/2026-symposium/GabrielaRoznawska_Headshot.jpg" alt="headshot of Gabriela Roznawska" loading="lazy" width="200" height="200" class="img-fluid rounded">
 
 **Gabriela Roznawska**, Grinnell College
 
 Gabriela Roznawska is a 4th year undergraduate student at Grinnell College, majoring in computer science and psychology. She pursues the Campus Tree Map project as a Vivero Digital Fellow in collaboration with prof. Elizabeth Queathem. Her academic interests include computational neuroscience and human-computer interaction.
 
-<img id="brian-rumsey" src="/assets/img/2026-symposium/BR-HS.jpg" alt="headshot of Brian Rumsey" loading="lazy" width="200" class="img-fluid rounded">
+<img id="brian-rumsey" src="/assets/img/2026-symposium/BR-HS.jpg" alt="headshot of Brian Rumsey" loading="lazy" width="200" height="261" class="img-fluid rounded">
 
 **Brian Rumsey**, Ph.D., Department of History, University of Northern Iowa
 
@@ -344,13 +344,13 @@ Dr. Brian Rumsey teaches history and sustainability at the University of Norther
 
 [Professional Website](https://csbs.uni.edu/history/directory/brian-rumsey){:target="_blank" rel="noopener"}
 
-<img id="allison-sheridan" src="/assets/img/2026-symposium/Allison_Sheridan_Headshot.jpg" alt="headshot of Allison Sheridan" loading="lazy" width="200" class="img-fluid rounded">
+<img id="allison-sheridan" src="/assets/img/2026-symposium/Allison_Sheridan_Headshot.jpg" alt="headshot of Allison Sheridan" loading="lazy" width="200" height="300" class="img-fluid rounded">
 
 **Allison Sheridan**, Iowa State University Museums
 
 Allison Sheridan is Curator of the Farm House Museum, Iowa State University's oldest campus building and a National Historic Landmark, and serves as the Collections Manager and Communications and Publications Manager for University Museums at Iowa State. She holds a B.S. in History (2001) and an M.S. in Interdisciplinary Graduate Studies (2011), both from Iowa State University. Her work focuses on collections stewardship, interpretation, and expanding public access to cultural heritage through digital and print publications.
 
-<img id="morgan-smith" src="/assets/img/2026-symposium/Morgan_Smith_Headshot.jpeg" alt="headshot of Morgan Smith" loading="lazy" width="200" class="img-fluid rounded">
+<img id="morgan-smith" src="/assets/img/2026-symposium/Morgan_Smith_Headshot.jpeg" alt="headshot of Morgan Smith" loading="lazy" width="200" height="200" class="img-fluid rounded">
 
 **Morgan Smith**, Grinnell College
 
@@ -358,7 +358,7 @@ Morgan Smith is a senior at Grinnell College, majoring in History. They are a di
 
 [Professional Website](https://morgansmith.sites.grinnell.edu/){:target="_blank" rel="noopener"}
 
-<img id="james-snyder" src="/assets/img/2026-symposium/James_Snyder_Headshot.jpg" alt="headshot of James Snyder" loading="lazy" width="200" class="img-fluid rounded">
+<img id="james-snyder" src="/assets/img/2026-symposium/James_Snyder_Headshot.jpg" alt="headshot of James Snyder" loading="lazy" width="200" height="200" class="img-fluid rounded">
 
 **James Snyder**, Grinnell College
 
@@ -366,13 +366,13 @@ James Snyder is a senior at Grinnell College studying Anthropology and Studio Ar
 
 [Professional Website](https://jamessnyder.sites.grinnell.edu/){:target="_blank" rel="noopener"}
 
-<img id="tara-wilson-pickering" src="/assets/img/2026-symposium/Tara.jpg" alt="headshot of Tara Wilson-Pickering" loading="lazy" width="200" class="img-fluid rounded">
+<img id="tara-wilson-pickering" src="/assets/img/2026-symposium/Tara.jpg" alt="headshot of Tara Wilson-Pickering" loading="lazy" width="200" height="267" class="img-fluid rounded">
 
 **Tara Wilson-Pickering**, Graduate Student in Women and Gender Studies, University of Northern Iowa
 
 Tara is a first year graduate student in the Women's and Gender Studies program, currently interested in exploring zines through an intersectional lens. Passionate about supporting local art, she serves as the vice-chair of the Cedar Falls Public Art Committee.
 
-<img id="bambi-yost" src="/assets/img/2026-symposium/Bambi_Yost_2024_Oct.jpg" alt="headshot of Bambi Yost" loading="lazy" width="200" class="img-fluid rounded">
+<img id="bambi-yost" src="/assets/img/2026-symposium/Bambi_Yost_2024_Oct.jpg" alt="headshot of Bambi Yost" loading="lazy" width="200" height="267" class="img-fluid rounded">
 
 **Bambi Yost**, Iowa State University
 
